@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FormMAUIAPP.Boxes"
+             BackgroundColor="White"
+             Shell.NavBarIsVisible="False"
+             Title="Boxes">
+    <Grid Padding="20"
+          RowSpacing="20"
+          ColumnSpacing="20"
+          RowDefinitions="Auto,Auto"
+          ColumnDefinitions="*,*"    
+    >
+        <VerticalStackLayout
+            BackgroundColor="Green"
+            Grid.Row="0"
+            Grid.Column="0"
+            Padding="20"
+        >
+            <Label Text="Active Projects"
+                       TextColor="White"
+                    FontAttributes="Bold"
+            />
+
+            <Label Text="23"
+                       FontSize="30"
+                       FontAttributes="Bold"
+                       TextColor="White"/>
+
+            <Label Text="↑ 3 More vs last 7 days"
+                       FontSize="12"
+                       TextColor="White"/>
+        </VerticalStackLayout>
+
+
+
+        <VerticalStackLayout
+                Grid.Row="0"
+                 Grid.Column="1"
+            BackgroundColor="LightCoral"
+            Padding="20"
+        >
+            <Label Text="Overdue"
+                       TextColor="White"
+                       FontAttributes="Bold"/>
+
+            <Label Text="12"
+                       FontSize="30"
+                       FontAttributes="Bold"
+                       TextColor="White"/>
+
+            <Label Text="↓ 1 Less vs last 7 days"
+                       FontSize="12"
+                       TextColor="White"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout
+            Grid.Row="1"
+            Grid.Column="0"
+            BackgroundColor="Orange"
+            Padding="20"
+         >
+            <Label Text="Pending"
+                       TextColor="White"
+                       FontAttributes="Bold"/>
+
+            <Label Text="35"
+                       FontSize="30"
+                       FontAttributes="Bold"
+                       TextColor="White"/>
+
+            <Label Text="↑ 1 New vs last 7 days"
+                       FontSize="12"
+                       TextColor="White"/>
+        </VerticalStackLayout>
+
+
+        <VerticalStackLayout
+            Grid.Row="1"
+            Grid.Column="1"
+            BackgroundColor="BlueViolet"
+            Padding="20"
+        >
+            <Label Text="Meetings"
+                       TextColor="White"
+                       FontAttributes="Bold"/>
+
+            <Label Text="None"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       TextColor="White"/>
+
+            <Label Text="No new Meetings"
+                       FontSize="12"
+                       TextColor="White"/>
+        </VerticalStackLayout>
+    </Grid>
+
+</ContentPage>

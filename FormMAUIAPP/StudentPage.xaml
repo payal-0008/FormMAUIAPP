@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FormMAUIAPP.StudentPage"
+             Title="StudentPage">
+
+    <StackLayout Padding="20">
+        <Label Text="Study Progress Tracker" 
+               FontSize="24" 
+               HorizontalOptions="Center" />
+
+        <Entry x:Name="SubjectEntry" 
+               Placeholder="Subject" />
+        <Entry x:Name="TimeEntry" 
+               Placeholder="Hours Studied" 
+               Keyboard="Numeric" />
+
+        <Button Text="Log Study" 
+                Clicked="OnLogClicked" />
+
+        <CollectionView x:Name="ProgressCollectionView">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <StackLayout>
+                        <Label Text="{Binding Subject}" />
+                        <Label Text="{Binding TimeStudied}" />
+                    </StackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </StackLayout>
+
+</ContentPage>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FormMAUIAPP.FormPage"
+             Title="FormPage">
+    <VerticalStackLayout Padding="15" Spacing="15">
+        <Label Text=" Hello, Payal Aggarwal"
+               FontSize="Title"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+        />
+
+        <Image 
+            Source="payal.jpeg"
+            HeightRequest="150"
+            WidthRequest="150"
+        />
+
+        <Label Text="Regestration Form"
+                FontSize="24"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+        />
+
+        <Label Text="Name"
+               FontSize="20"    
+         />
+        <Entry Placeholder="Enter Your Name:"/>
+
+        <Label Text="Email"
+            FontSize="20"    
+         />
+        <Entry Placeholder="Enter Your Email:"/>
+
+        <Label Text="Password"
+           FontSize="20"    
+        />
+        <Entry Placeholder="Enter Your Password:"/>
+
+        <Label Text="Phone No."
+            FontSize="20"    
+         />
+        <Entry Placeholder="Enter Your Ph-No.: "/>
+
+        <Label Text="Gender"
+           FontSize="20"
+        />
+        <HorizontalStackLayout>
+            <RadioButton Content="Male"/>
+            <RadioButton Content="FeMale"/>
+        </HorizontalStackLayout>
+
+        <Button Text="Submit"
+                HorizontalOptions="Center"
+        />
+
+    </VerticalStackLayout>
+</ContentPage>

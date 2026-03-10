@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FormMAUIAPP.SignIn"
+             BackgroundColor="Wheat"
+             Shell.NavBarIsVisible="False"
+    Title="SignIn">
+    <ScrollView>
+    <Grid
+    RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto"
+    RowSpacing="20"
+    Padding="30"
+    >
+        <Image
+            Source="sign.png"
+            HorizontalOptions="Center"
+            Grid.Row="0"
+            HeightRequest="200"
+        />
+
+        <Label Grid.Row="1"
+               Text="Sign In"
+               FontSize="36"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="Black"
+         />
+
+         <Frame Grid.Row="2"
+               CornerRadius="12"
+               Margin="20,10"
+                Padding="10"
+         >
+         <Entry Placeholder="Email address"
+                TextColor="{AppThemeBinding Light=#1E1E1E, Dark=#1E1E1E}"
+         />
+         </Frame>
+
+         <Frame Grid.Row="3"
+                CornerRadius="12"
+                Margin="20,10"
+                Padding="10"
+         >
+         <Entry Placeholder="Password"
+               TextColor="{AppThemeBinding Light=#1E1E1E, Dark=#1E1E1E}"
+         />
+          </Frame>
+        
+         <Button
+            Grid.Row="4"
+            Text="Log In"
+            TextColor="White"
+            BackgroundColor="{AppThemeBinding Light=#1E1E1E, Dark=#1E1E1E}"
+            HeightRequest="55"
+            FontSize="20"
+            Clicked="Login_Btn"
+            CornerRadius="30"
+            FontAttributes="Bold"
+            Margin="20,0"
+        />
+
+        <Label
+           Grid.Row="5"
+           Text="Forgot Password?"
+           HorizontalOptions="Center"
+           FontSize="18"
+           TextColor="Black"
+            Margin="0,15,0,0"
+        />    
+    </Grid>
+    </ScrollView>
+</ContentPage>
