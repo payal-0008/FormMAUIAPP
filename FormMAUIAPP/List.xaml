@@ -7,7 +7,7 @@
              Shell.NavBarIsVisible="False"
              Title="List">
     <CollectionView ItemsSource="{Binding ListModel}"
-                  Margin="0,50,0,0">
+                  Margin="10,50,10,10">
         <CollectionView.ItemsLayout>
             <GridItemsLayout Orientation="Vertical" Span="2"/>
         </CollectionView.ItemsLayout>
